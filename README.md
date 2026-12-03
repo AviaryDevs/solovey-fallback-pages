@@ -2,11 +2,10 @@
 
 Static decoy page templates for the Solovey UI `fallback-html` component.
 
-The panel downloads this repository catalog at:
-
-```text
-https://raw.githubusercontent.com/MalenkiySolovey/solovey-fallback-pages/main/templates/catalog.json
-```
+The panel downloads the [template catalog](templates/catalog.json) and its
+relative manifest and asset paths from GitHub's raw file endpoint, not GitHub
+Pages. The catalog's configured address is owned by the `fallback-html`
+component.
 
 ## Structure
 
